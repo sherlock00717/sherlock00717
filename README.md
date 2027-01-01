@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · sherlock00717</sub></p>
 <h1>sherlock00717</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>full-stack engineer</h2>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
